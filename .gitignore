@@ -1,0 +1,19 @@
+# Editor backup, swap, and lock files
+*~
+*.swp
+*.swo
+*.swn
+#*#
+.#*
+*.bak
+*.orig
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Local pager/contact lists, site configs, and runtime logs
+*pager_numbers*
+sourceme.txt
+*.sourceme
+*.log
